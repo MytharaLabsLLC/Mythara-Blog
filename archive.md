@@ -10,6 +10,7 @@ Every morning edition of Mythara News, newest first.
 
 ## November 2026
 
+- [Morning edition — November 29, 2026](/Mythara-Blog/2026/11/29/morning-edition.html) — 14 stories
 - [Morning edition — November 28, 2026](/Mythara-Blog/2026/11/28/morning-edition.html) — 14 stories
 - [Morning edition — November 27, 2026](/Mythara-Blog/2026/11/27/morning-edition.html) — 14 stories
 - [Morning edition — November 26, 2026](/Mythara-Blog/2026/11/26/morning-edition.html) — 14 stories
