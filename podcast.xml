@@ -5,7 +5,7 @@
     <link>https://mytharalabs.com/Mythara-Blog/radio/</link>
     <description>A daily news radio edition from Denver, produced by Mythara Labs. Every story is checked across outlets and judged in the open by a panel of eight witnesses before it airs. The record is public at mytharalabs.com.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:23:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:36:32 GMT</lastBuildDate>
     <atom:link href="https://mytharalabs.com/Mythara-Blog/podcast.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://mytharalabs.com/Mythara-Blog/assets/images/podcast-cover.jpg</url>
@@ -23,6 +23,17 @@
     </itunes:category>
     <itunes:image href="https://mytharalabs.com/Mythara-Blog/assets/images/podcast-cover.jpg" />
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Mythara News Radio — December 9, 2026</title>
+      <link>https://mytharalabs.com/Mythara-Blog/radio/</link>
+      <guid isPermaLink="true">https://mytharalabs.com/Mythara-Blog/radio/radio-edition-2026-12-09.mp3</guid>
+      <pubDate>Wed, 09 Dec 2026 07:36:30 GMT</pubDate>
+      <description>The Mythara News radio edition for December 9, 2026. Top stories: Plug-and-play solar could be coming to a balcony near you under new Colorado law; Autonomous Black Hawk navigates, lands without assistance; Wilmington Institute governmental board pushes back on plans to house Biden presidential center.</description>
+      <enclosure url="https://mytharalabs.com/Mythara-Blog/radio/radio-edition-2026-12-09.mp3" length="8364484" type="audio/mpeg" />
+      <itunes:duration>17:25</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Mythara News Radio — December 8, 2026</title>
       <link>https://mytharalabs.com/Mythara-Blog/radio/</link>
