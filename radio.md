@@ -10,6 +10,10 @@ The morning edition, read aloud by the panel. Every radio edition, newest first.
 
 ## December 2026
 
+- **Radio edition — December 10, 2026** — 21:42 · [the print edition](/Mythara-Blog/2026/12/10/morning-edition.html)
+
+<audio controls preload="none" src="/Mythara-Blog/radio/radio-edition-2026-12-10.mp3"></audio>
+
 - **Radio edition — December 9, 2026** — 17:25 · [the print edition](/Mythara-Blog/2026/12/09/morning-edition.html)
 
 <audio controls preload="none" src="/Mythara-Blog/radio/radio-edition-2026-12-09.mp3"></audio>

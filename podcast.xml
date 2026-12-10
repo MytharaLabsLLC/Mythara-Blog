@@ -5,7 +5,7 @@
     <link>https://mytharalabs.com/Mythara-Blog/radio/</link>
     <description>A daily news radio edition from Denver, produced by Mythara Labs. Every story is checked across outlets and judged in the open by a panel of eight witnesses before it airs. The record is public at mytharalabs.com.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:36:32 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:48:35 GMT</lastBuildDate>
     <atom:link href="https://mytharalabs.com/Mythara-Blog/podcast.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://mytharalabs.com/Mythara-Blog/assets/images/podcast-cover.jpg</url>
@@ -23,6 +23,17 @@
     </itunes:category>
     <itunes:image href="https://mytharalabs.com/Mythara-Blog/assets/images/podcast-cover.jpg" />
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Mythara News Radio — December 10, 2026</title>
+      <link>https://mytharalabs.com/Mythara-Blog/radio/</link>
+      <guid isPermaLink="true">https://mytharalabs.com/Mythara-Blog/radio/radio-edition-2026-12-10.mp3</guid>
+      <pubDate>Thu, 10 Dec 2026 07:48:32 GMT</pubDate>
+      <description>The Mythara News radio edition for December 10, 2026. Top stories: Iranian minister says only negotiation can end conflict after Trump rejects Hormuz deal; Kodak Brings Back Microfilm As AI Scrambles Cybersecurity; Josh Hawley Calls for Nationwide One-Year Moratorium on Data Centers.</description>
+      <enclosure url="https://mytharalabs.com/Mythara-Blog/radio/radio-edition-2026-12-10.mp3" length="5207612" type="audio/mpeg" />
+      <itunes:duration>21:42</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Mythara News Radio — December 9, 2026</title>
       <link>https://mytharalabs.com/Mythara-Blog/radio/</link>
