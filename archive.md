@@ -10,6 +10,7 @@ Every morning edition of Mythara News, newest first.
 
 ## December 2026
 
+- [Morning edition — December 24, 2026](/Mythara-Blog/2026/12/24/morning-edition.html) — 0 stories
 - [Morning edition — December 23, 2026](/Mythara-Blog/2026/12/23/morning-edition.html) — 0 stories
 - [Morning edition — December 22, 2026](/Mythara-Blog/2026/12/22/morning-edition.html) — 0 stories
 - [Morning edition — December 21, 2026](/Mythara-Blog/2026/12/21/morning-edition.html) — 0 stories
