@@ -8,6 +8,9 @@ permalink: /archive/
 
 Every morning edition of Mythara News, newest first.
 
+## January 2027
+
+- [Morning edition — January 1, 2027](/Mythara-Blog/2027/01/01/morning-edition.html) — 0 stories
 ## December 2026
 
 - [Morning edition — December 31, 2026](/Mythara-Blog/2026/12/31/morning-edition.html) — 1 story
