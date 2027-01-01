@@ -8,6 +8,12 @@ permalink: /radio/
 
 The morning edition, read aloud by the panel. Every radio edition, newest first.
 
+## January 2027
+
+- **Radio edition — January 1, 2027** — 18:25 · [the print edition](/Mythara-Blog/2027/01/01/morning-edition.html)
+
+<audio controls preload="none" src="/Mythara-Blog/radio/radio-edition-2027-01-01.mp3"></audio>
+
 ## December 2026
 
 - **Radio edition — December 31, 2026** — 17:23 · [the print edition](/Mythara-Blog/2026/12/31/morning-edition.html)
