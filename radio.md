@@ -10,6 +10,10 @@ The morning edition, read aloud by the panel. Every radio edition, newest first.
 
 ## January 2027
 
+- **Radio edition — January 2, 2027** — 19:29 · [the print edition](/Mythara-Blog/2027/01/02/morning-edition.html)
+
+<audio controls preload="none" src="/Mythara-Blog/radio/radio-edition-2027-01-02.mp3"></audio>
+
 - **Radio edition — January 1, 2027** — 18:25 · [the print edition](/Mythara-Blog/2027/01/01/morning-edition.html)
 
 <audio controls preload="none" src="/Mythara-Blog/radio/radio-edition-2027-01-01.mp3"></audio>
