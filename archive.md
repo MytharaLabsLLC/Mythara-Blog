@@ -10,6 +10,7 @@ Every morning edition of Mythara News, newest first.
 
 ## January 2027
 
+- [Morning edition — January 2, 2027](/Mythara-Blog/2027/01/02/morning-edition.html) — 12 stories
 - [Morning edition — January 1, 2027](/Mythara-Blog/2027/01/01/morning-edition.html) — 0 stories
 ## December 2026
 
